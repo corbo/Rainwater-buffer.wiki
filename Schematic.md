@@ -1,3 +1,4 @@
 # Schematic
 
-![[../images/Rainwater_bb.png]]
+
+![Breadboard schematic](/Rainwater-buffer/images/Rainwater_bb.png)
