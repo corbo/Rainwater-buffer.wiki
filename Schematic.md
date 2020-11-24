@@ -2,3 +2,5 @@
 
 
 ![Breadboard schematic](/Rainwater-buffer/images/Rainwater_bb.png)
+
+![Breadboard schematic](../images/Rainwater_bb.png)
