@@ -1,4 +1,4 @@
 # Schematic
 
 ![Breadboard schematic]
-[[images/rainwater_bb.png]]
+[[images/Rainwater_bb.png]]
