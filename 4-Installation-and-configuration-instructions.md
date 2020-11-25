@@ -6,4 +6,6 @@ That needs to be copied to config.h
 
 With the editor the Wifi credentials need to be entered at the appropriate lines.
 
-Also the parameters for the waterbarrel need to be adjusted. The dimensions are metric, also in centimeters. 
+Also the parameters for the waterbarrel need to be adjusted. The dimensions are metric, also in centimeters.
+
+The software than can be compiled and flashed into the ESP32 processor
