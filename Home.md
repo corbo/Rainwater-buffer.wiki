@@ -4,14 +4,14 @@ This is a project submitted to the https://hackathon.iot2tangle.io/ hackaton.
 
 
 ## Problem:
-Flooding in urbanized areas in case of heavy rainfall
+Flooding in urbanized areas in case of heavy rainfall. Nowadays we experience that the rainfall intensifies and because in urbanized areas the soil is sealed with buildings and roads etc. rainwater has little chance to be absorbed into the soil. This results in flooded streets, basements and crawlspaces. The sewer infrastructure does not always seem te be capable of handling the intense amount of rainwater.
     
 ## (Possible) solution:
-Controll, private, rainbarrels by emptying them before another heavy rain shower is expected in order to create a buffer for rainwater. The collective buffers will help prevent the new fallen rainwater to overload the sewer infrastructure.
+Controll, private, rainbarrels by emptying them before another heavy rain shower is expected. This way a buffer for rainwater will be created. The collective buffers/barrels will help prevent the new fallen rainwater to overload the sewer infrastructure.
 
 ## Operation:
 Waterlevel in the rainbarrel will be monitored in order to determine it's capacity, fillingstate and degree of rainfall.
-The organisation in charge of the city's sewer can remotely open selected valves to drain the filled rainwater barrels in a controlled fashion.
+The organisation in charge of the city's or county's sewer infrastructure can remotely open selected valves to drain the filled rainwater barrels in a controlled fashion. 
     
 The waterlevels and capacities are transmitted to the tangle making that information available for the sewer organisation.
 When expecting heavy rainfall in it's area the sewer organisation can select barrels and send a drain command to them, possibly with an accompanying micro payment for the services rendered by the person who installed such a barrel.
