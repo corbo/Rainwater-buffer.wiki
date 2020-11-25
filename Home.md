@@ -10,7 +10,8 @@ Flooding in urbanized areas in case of heavy rainfall. Nowadays we experience th
 Controll, private, rainbarrels by emptying them before another heavy rain shower is expected. This way a buffer for rainwater will be created. The collective buffers/barrels will help prevent the new fallen rainwater to overload the sewer infrastructure.
 
 ## Operation:
-Waterlevel in the rainbarrel will be monitored in order to determine it's capacity, fillingstate and degree of rainfall.
+Waterlevel in the rainbarrel will be monitored in order to determine it's capacity, fillingstate and degree of rainfall. This is done by a ultrasonic distance sensor mounted in the lid of the barrel. The dimensions of the barrel are given and by subtracting the distance to the waterlevel/watertable the volume can be calculated. Also, when measuring periodically, the rainfall-intensity can be estimated. A roof will absorb at first so there will be a hysteresis in inflow.
+
 The organisation in charge of the city's or county's sewer infrastructure can remotely open selected valves to drain the filled rainwater barrels in a controlled fashion. 
     
 The waterlevels and capacities are transmitted to the tangle making that information available for the sewer organisation.
