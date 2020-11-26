@@ -4,7 +4,38 @@ Therefore the needed external libraries are automatically installed.
 In the project .\src subdirectory is an example config_example.h 
 That needs to be copied to config.h
 
+### Edit src\config.h
+The following changes need to be made to reflect your installations situation
+```
+const char* ssid     = "<Your SSID>"; // ESP32 and ESP8266 uses 2.4GHZ wifi only
+const char* password = "<Your Wifi password>"; 
+```
 With the editor the Wifi credentials need to be entered at the appropriate lines.
+
+```
+const char* devicename = "ESP32D0WDQ6";
+#define mqtt_server "192.168.1.15"
+```
+The IP address of the MQTT server above is available to enable monitoring of the sensordata. It is not mandatory to edit this in case you do not need it to be sent to a MQTT broker
+```
+
+//Your Domain name with URL path or IP address with path
+const char* serverName = "http://192.168.1.21:8080/sensor_data";
+```
+Data from the sensor will be send to the IOTA Tangle by means of the HTTP Streams gateway. An on-site gateway can be configured using a Raspberry Pi. The IP address and portnumber need to be entered above.
+```
+
+const double Pi = 3.1415926535897932384626433;
+
+// Metrics of the rainbarrel, in this case a cut off conical bucket
+//   Radius at the maximum waterlevel
+const float TopRadius = 45.75;
+//   Radius at the bottom
+const float BottomRadius = 35.001;
+//   Height when water is at maximum waterlevel
+const float Height = 98.5;
+```
+
 
 Also the parameters for the waterbarrel need to be adjusted. The dimensions are metric, also in centimeters.
 
