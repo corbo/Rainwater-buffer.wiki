@@ -25,4 +25,8 @@ An ESP32 microcontroller is equiped with a SN-SR04T waterproof ultrasonic distan
 The distance sensor is mounted in the lid of the rainwaterbarrel facing down measuring the distance to the water. The distance will be converted to a volume. 
 A 12V valve is placed between a feeder hose starting in the barrel and a drain hose ending in the sewer. A IRLB721PbF MOSFET controlled by the ESP32 is switching the 12V power for opening the valve. This type of MOSFET has been chosen because it's gate can be controlled directly by the 3.3V logic levels of the ESP32.
 
+## Test bed installation
+A short ![video](https://drive.google.com/file/d/10u1gabWqkkJ9oYnJydPtOL3sJFwMfCV5/view?usp=sharing) has been made showing the components of the project:
+
+
 
