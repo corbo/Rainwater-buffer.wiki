@@ -1,3 +1,4 @@
+### Software development environment
 The software for this project is setup as a Platformio project for Visual Studio Code.
 Therefore the needed external libraries are automatically installed.
 
@@ -24,6 +25,9 @@ const char* serverName = "http://192.168.1.21:8080/sensor_data";
 ```
 Data from the sensor will be send to the IOTA Tangle by means of the HTTP Streams gateway. An on-site gateway can be configured using a Raspberry Pi. The IP address and portnumber need to be entered above.
 
+
+
+Also the parameters for the rainwater-barrel need to be adjusted. The dimensions are metric, also in centimeters.
 ```
 const double Pi = 3.1415926535897932384626433;
 
@@ -41,7 +45,7 @@ const float BottomRadius = 35.001;
 //   Height when water is at maximum waterlevel
 const float Height = 98.5;
 ```
+The height must be the distance measured straight down, not slanted along the barrel wall.
 
-Also the parameters for the waterbarrel need to be adjusted. The dimensions are metric, also in centimeters.
-
+### Compilation
 The software than can be compiled and flashed into the ESP32 processor
