@@ -1,6 +1,6 @@
 Welcome to the Rainwater-buffer wiki!
 
-This is a project submitted to the https://hackathon.iot2tangle.io/ hackaton.
+This is a project submitted to the [IOT2Tangle hackaton](https://hackathon.iot2tangle.io/) .
 
 
 ## Problem:
