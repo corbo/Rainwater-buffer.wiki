@@ -2,7 +2,7 @@ When searching for a solution for a problem the first ideas should be realised a
 
 The value of the IOTA Tangle and the Streams way to interact with it lies in the fact that the data from sensors can become accessible by anyone at any time at a central place. The sensor, or sensor clusters, can become 'author' at any time and add data to the tangle. A "to whom it may concern" can become a subscriber to certain data when the need arises. This kind of solves the chicken and egg problem.
 
-Measuring and publishing it as data requires an investment. That comes at a price and might become an obstacle. By means of micropayments the investment can be, partly, compensated and therefore removing such an obstacle.
+Measuring and publishing it as data and allowing an actuator to perform a task requires an investment. That comes at a price and might become an obstacle. By means of micropayments the investment can be, partly, compensated and therefore removing such an obstacle.
 
 Unfortunately this all has not yet been implemented in this project in this state but hopefully this might be a stepping stone in a path towards that goal.
 
