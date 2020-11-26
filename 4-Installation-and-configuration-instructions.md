@@ -3,10 +3,10 @@ The software for this project is setup as a Platformio project for Visual Studio
 Therefore the needed external libraries are automatically installed.
 
 In the project .\src subdirectory is an example config_example.h 
-That needs to be copied to config.h
+That needs to be copied to config.h and edited.
 
 ### Edit src\config.h
-The following changes need to be made to reflect your installation's situation
+The following changes need to be made to reflect your installation's situation:
 ```
 const char* ssid     = "<Your SSID>"; // ESP32 and ESP8266 uses 2.4GHZ wifi only
 const char* password = "<Your Wifi password>"; 
