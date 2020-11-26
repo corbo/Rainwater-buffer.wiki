@@ -6,3 +6,6 @@
 ### Plumbing
 * Gardenhose, possibly with fittings and clamps to connect to the valve 
 * Waterbarrel
+### Streams gateway
+* Raspberry Pi with http streams gateway software installed according to [these instructions](https://github.com/iot2tangle/Streams-http-gateway)
+
